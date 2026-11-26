@@ -1,0 +1,11 @@
+# Chaves e segredos
+.env
+.env.*
+*.key
+segredos*
+
+# Arquivos temporários
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
