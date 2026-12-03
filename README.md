@@ -16,8 +16,8 @@ Clique no selo para abrir o notebook no Colab. Ao terminar, baixe o `.ipynb` (Ar
 | Aula | Data | Tema | Notebook |
 | --- | --- | --- | --- |
 | 1 | Qui 26/11 | Python para ler textos | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/curso-abrindo-a-caixa-preta/repositorio-modelo/blob/main/notebooks/aula-1-python-dom-casmurro.ipynb) |
-| 2 | Ter 01/12 | Dados e gráficos que argumentam | em breve |
-| 3 | Qui 03/12 | Por dentro de um modelo de linguagem | em breve |
+| 2 | Qui 03/12 | Da tabela ao modelo | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/curso-abrindo-a-caixa-preta/repositorio-modelo/blob/main/notebooks/aula-2-da-tabela-ao-modelo.ipynb) |
+| 3 | a confirmar | Por dentro de um modelo de linguagem | em breve |
 | 4 | Qui 10/12 | Transcrever e classificar | em breve |
 | 5 | Ter 15/12 | Programar com agentes, com revisão | em breve |
 | 6 | Qui 17/12 | Seu próprio agente de pesquisa | em breve |
