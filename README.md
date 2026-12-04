@@ -15,6 +15,7 @@ Clique no selo para abrir o notebook no Colab. Ao terminar, baixe o `.ipynb` (Ar
 
 | Aula | Data | Tema | Notebook |
 | --- | --- | --- | --- |
+| 0 | Ter 24/11 | Ambiente funcionando | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/curso-abrindo-a-caixa-preta/repositorio-modelo/blob/main/notebooks/aula-0-setup.ipynb) |
 | 1 | Qui 26/11 | Python para ler textos | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/curso-abrindo-a-caixa-preta/repositorio-modelo/blob/main/notebooks/aula-1-python-dom-casmurro.ipynb) |
 | 2 | Qui 03/12 | Da tabela ao modelo | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/curso-abrindo-a-caixa-preta/repositorio-modelo/blob/main/notebooks/aula-2-da-tabela-ao-modelo.ipynb) |
 | 3 | a confirmar | Por dentro de um modelo de linguagem | em breve |
